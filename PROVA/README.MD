@@ -1,10 +1,14 @@
 [AVALIACAO CLOUD] - VINICIUS GIGANTE DE OLIVEIRA - 6324558
 
-# Secao 1 Dissertativas
+Respostas questoes teoricas
 
 ## 1 questao
 A diferenca entre uma VM e um conteiner docker e que o conteiner compartilha do kernel
 do SO do host enquanto a VM utiliza kernel proprio.
+O Docker funciona com imagens em camadas tipo uma pilha, só que essas camadas são read-only. 
+se acontecer alguma mudança, não mexe nas camadas antigas, ele usa COW, ou seja, so cria uma nova camada quando precisa escrever algo.
+quando você dá um docker rm, essa writable layer e apagada junto com o container, por isso ele é considerado efêmero 
+se você não colocou em volume, perdeu tudo que foi alterado ali dentro.
 
 ## 2 questao
 
